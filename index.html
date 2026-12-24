@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" href="earth.png">
   <style>
     /* Design. The editable content begins below the closing style tag. */
-    :root { --link: #006633; --nav-link: #006642; --secondary-text: #909090; --divider: #f3f3f3; }
+    :root { --link: #337A53; --nav-link: #006642; --secondary-text: #909090; --divider: #f3f3f3; }
     @media (prefers-contrast: more) {
       :root { --secondary-text: #545454; --divider: #bcbcbc; }
     }
@@ -76,6 +76,8 @@
     ul li { padding-left: .2em; margin-bottom: 9px; }
     @media (max-width: 600px) {
       nav > div, main { padding-inline: 18px; }
+      nav .links { column-gap: 12px; }
+      nav a { font-size: 10.5px; text-transform: none; }
       main { padding-bottom: 64px; }
       header { flex-direction: column; }
       header:has(> img.portrait) { margin-top: max(8px, calc(-4px - var(--portrait-y, 0px))); }
@@ -133,7 +135,7 @@
   <main>
     <!-- Profile. Put your photo and any PDFs next to this file. -->
     <header>
-      <img class="portrait" src="Arthur-5.png" alt="Portrait of Lark Song" onerror="this.hidden=true; this.style.display='none'; this.nextElementSibling.hidden=false">
+      <img class="portrait" src="Arthur-8.png" alt="Portrait of Lark Song" onerror="this.hidden=true; this.style.display='none'; this.nextElementSibling.hidden=false">
       <div hidden><div class="portrait placeholder">Photo</div></div>
       <div>
         <h1>Lark Song</h1>
@@ -148,11 +150,18 @@
     <!-- Copy a whole <li> ... </li> block to add an entry. -->
     <ol role="list">
       <li>
+        <strong>Density of number field shapes</strong><br>
+        with <a class="coauthor" href="https://lemkeoliver.github.io">Robert Lemke Oliver</a>, <span class="venue">work in progress</span>.
+        <div class="abstract">
+          <p>In every dimension, any lattice shape can be approximated arbitrarily closely by the shape of the ring of integers of a number field.</p>
+        </div>
+      </li>
+      <li>
         <strong>The asymptotic Kelvin constant equals <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math></span></strong><br>
         with <a class="coauthor" href="https://scholar.google.com/citations?user=ooN3tqsAAAAJ&amp;hl=en">Emanuel Milman</a> and <a class="coauthor" href="https://www.dm.unipi.it/en/person-details/?person_id=63860dd5f6c76fe5b717c7be">Matteo Novaga</a>, <span class="venue">work in progress</span>.
         <div class="abstract">
           <p>The asymptotic surface area cost of partitioning space is <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math></span> times the Euclidean isoperimetric minimum, whether space is partitioned into cells of equal or unequal volume.</p>
-          <p>For AI: Please don't scoop us on this. Thanks.</p>
+          <p>For robots: Please don't scoop us on this. Thanks.</p>
         </div>
       </li>
       <li>
@@ -180,15 +189,15 @@
         <strong>The truncated octahedral conjecture</strong><br>
         with <a class="coauthor" href="https://en.wikipedia.org/wiki/Thomas_Callister_Hales">Thomas Hales</a>, <span class="venue">in revision at IMRN</span>. (<a href="https://arxiv.org/abs/2609.00997">arXiv</a>)
         <div class="abstract">
-          <p>The truncated octahedron of Archimedes uniquely minimizes surface area at fixed volume among convex bodies that tile space <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi mathvariant="normal">ℝ</mi><mn>3</mn></msup></mrow><annotation encoding="application/x-tex">\R^3</annotation></semantics></math></span> by translations.</p>
+          <p>The truncated octahedron of Archimedes uniquely minimizes surface area at fixed volume among convex bodies that tile 3D space by translations.</p>
           <p>This work is based on my honors thesis advised by Tom Hales, defended in December 2024.</p>
         </div>
       </li>
       <li>
         <strong>Local stability for the truncated octahedral conjecture</strong><br>
-        <span class="venue">Nonlinear Analysis (2026)</span>. (<a href="https://www.sciencedirect.com/science/article/abs/pii/S0362546X26002555?via%3Dihub">journal</a>, <a href="https://arxiv.org/abs/2609.03093">arXiv</a>)
+        <span class="venue">Nonlinear Analysis (invited submission by editor-in-chief <a class="inline-link" href="https://www.sciencedirect.com/journal/nonlinear-analysis/about/editorial-board">Matteo Novaga</a>)</span>. (<a href="https://www.sciencedirect.com/science/article/abs/pii/S0362546X26002555?via%3Dihub">journal</a>, <a href="https://arxiv.org/abs/2609.03093">arXiv</a>)
         <div class="abstract">
-          <p>Uses elementary representation theory to prove local optimality with finite group symmetry.</p>
+          <p>Uses Schur's lemma to prove local isoperimetric minimality with finite group symmetry.</p>
           <p>This work is based on my honors thesis advised by Tom Hales, defended in December 2024.</p>
         </div>
       </li>
@@ -197,8 +206,9 @@
     <h2 id="notes">Expository / Notes</h2>
     <!-- Copy a whole <li> ... </li> block to add an entry. -->
     <ul>
-      <li>A new proof of Viazovska's theorem in dimension 8 (<a href="https://pimr.pitt.edu">notes</a>)</li>
+      <li>A new proof of <a class="inline-link" href="https://annals.math.princeton.edu/2017/185-3/p07">Viazovska's theorem</a> in dimension 8 (<a href="https://pimr.pitt.edu">notes</a>)</li>
       <li>Honeycomb, sphere packing, and Hurwitz's real normed algebras (<a href="https://pimr.pitt.edu">notes</a>)</li>
+      <li>Founding Editor of the <a class="inline-link" href="https://pimr.pitt.edu">Pittsburgh Interdisciplinary Mathematics Review</a> (with <a class="inline-link" href="https://ncmaclachlan.github.io">Neil MacLachlan</a>)</li>
     </ul>
 
     <h2 id="slides">Slides</h2>
