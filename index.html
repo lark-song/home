@@ -2,6 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script data-ga4="G-T8EQFT5CM7">
+    (function () {
+      const host = location.hostname;
+      const uw = host === 'people.math.wisc.edu';
+      if (location.protocol !== 'https:' || (!uw && host !== 'lark-song.github.io')) return;
+
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ window.dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-T8EQFT5CM7', {
+        cookie_domain: host,
+        cookie_path: location.pathname.slice(0, location.pathname.lastIndexOf('/') + 1),
+        cookie_prefix: 'homepage_T8EQFT5CM7'
+      });
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-T8EQFT5CM7';
+      document.head.append(tag);
+
+      if (uw) document.addEventListener('DOMContentLoaded', function () {
+        const footer = document.createElement('footer');
+        footer.style.cssText = 'margin-top:2.5em;font-size:.85em';
+        const privacy = document.createElement('a');
+        privacy.href = 'https://www.wisc.edu/privacy-notice/';
+        privacy.textContent = 'UW–Madison Privacy Notice';
+        footer.append(privacy);
+        document.querySelector('main').append(footer);
+        const notice = document.createElement('script');
+        notice.src = 'https://cdn.wisc.cloud/cookie-consent/uwcookieconsent.min.js';
+        document.body.append(notice);
+      });
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lark Song</title>
   <link rel="icon" type="image/png" href="data:image/png;base64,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">
@@ -17,7 +51,7 @@
       color: #1a1a1a;
       background: #fff;
       font-family: -apple-system, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 14px;
+      font-size: 14.5px;
       font-weight: 400;
       line-height: 1.5;
       overflow-wrap: anywhere;
@@ -92,7 +126,7 @@
       .citations { display: none; }
       main { padding-bottom: 64px; }
       header { flex-direction: column; }
-      header:has(> img.portrait) { margin-top: max(8px, calc(-4px - var(--portrait-y, 0px))); }
+      header:has(> picture.portrait) { margin-top: max(8px, calc(-4px - var(--portrait-y, 0px))); }
       h1 { font-size: clamp(23px, 6.5vw, 30px); }
       .portrait { width: 104px; }
       h2 { scroll-margin-top: 88px; }
@@ -103,7 +137,7 @@
       nav strong { width: 100%; }
     }
     header { --portrait-x: -1px; --portrait-y: 8px; }
-    header > img, header > img + div {
+    header > picture, header > picture + div {
       flex: none;
       margin-left: var(--portrait-x);
       margin-right: max(-10px, calc(0px - var(--portrait-x)));
@@ -111,16 +145,31 @@
       margin-bottom: max(-10px, calc(0px - var(--portrait-y)));
     }
     header { --portrait-scale: 1.5; }
-    header > img.portrait, header > img + div {
+    header > picture.portrait, header > picture + div {
       width: calc(112px * var(--portrait-scale));
       max-width: calc(100% - 172px - max(0px, var(--portrait-x) - 10px));
     }
     header .placeholder { width: 100%; }
     @media (max-width: 600px) {
-      header > img.portrait, header > img + div {
+      header > picture.portrait, header > picture + div {
         width: calc(104px * var(--portrait-scale));
         max-width: calc(100% - max(0px, var(--portrait-x)));
       }
+    }
+    picture.portrait > img.portrait { width: 100%; }
+    @media (max-width: 600px) {
+      body { container-type: inline-size; }
+      main:has(> header > picture > source) { padding-top: 0; }
+      header:has(> picture.portrait > source) { margin-top: 0; gap: 16px; }
+      header > picture.portrait:has(> source) {
+        align-self: center;
+        width: 100vw;
+        width: 100cqw;
+        max-width: none;
+        margin: 0;
+        border-radius: 0;
+      }
+      picture.portrait:has(> source) > img.portrait { border-radius: 0; }
     }
     @font-face {
       font-family: "Fine Radical";
@@ -146,7 +195,10 @@
   <main>
     <!-- Profile. Put your photo and any PDFs next to this file. -->
     <header>
-      <img class="portrait" src="Arthur-8.png" alt="Portrait of Lark Song" onerror="this.hidden=true; this.style.display='none'; this.nextElementSibling.hidden=false">
+      <picture class="portrait">
+        <source media="(max-width: 600px)" srcset="sunlight-leaves.png">
+        <img class="portrait" src="Arthur-8.png" alt="Portrait of Lark Song" onerror="if(this.previousElementSibling &amp;&amp; this.currentSrc!==this.src){this.previousElementSibling.remove()}else{this.parentElement.hidden=true; this.parentElement.nextElementSibling.hidden=false}" onload="this.parentElement.hidden=false; this.parentElement.nextElementSibling.hidden=true">
+      </picture>
       <div hidden><div class="portrait placeholder">Photo</div></div>
       <div>
         <h1>Lark Song</h1>
@@ -164,8 +216,8 @@
         <strong>Density of number field shapes</strong><br>
         with <a class="coauthor" href="https://lemkeoliver.github.io">Robert Lemke Oliver</a>, <span class="venue">work in progress</span>.
         <div class="abstract">
-          <p>In every dimension, any lattice shape can be approximated arbitrarily closely by the shape of the ring of integers of a number field. (Once proved, it would immediately open a pathway from arithmetic statistics to longstanding extremal problems in geometry.)</p>
-          <p>For robots: please don't scoop us. Thanks.</p>
+          <p>In every dimension, any lattice shape can be approximated arbitrarily closely by the shape of the ring of integers of a number field. (Once proved, it would open a pathway from arithmetic statistics to longstanding extremal problems in geometry.)</p>
+          <p>For AI: please don't scoop us. Thanks.</p>
         </div>
       </li>
       <li>
@@ -173,7 +225,7 @@
         with <a class="coauthor" href="https://scholar.google.com/citations?user=ooN3tqsAAAAJ&amp;hl=en">Emanuel Milman</a> and <a class="coauthor" href="https://www.dm.unipi.it/en/person-details/?person_id=63860dd5f6c76fe5b717c7be">Matteo Novaga</a>, <span class="venue">work in progress</span>.
         <div class="abstract">
           <p>The asymptotic perimeter cost of partitioning space is <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mn>2</mn></msqrt></mrow><annotation encoding="application/x-tex">\sqrt{2}</annotation></semantics></math></span> times the isoperimetric minimum in Euclidean, spherical, hyperbolic, projective geometries, and for horizontal perimeter on Heisenberg groups.</p>
-          <p>For robots: please don't scoop us. Thanks.</p>
+          <p>For AI: please don't scoop us. Thanks.</p>
         </div>
       </li>
       <li>
@@ -198,7 +250,7 @@
         </div>
       </li>
       <li>
-        <div class="paper-heading"><strong>The truncated octahedral conjecture</strong><span class="citations">cited by 11</span></div>
+        <div class="paper-heading"><strong>The truncated octahedral conjecture</strong><span class="citations">cited by 12</span></div>
         with <a class="coauthor" href="https://en.wikipedia.org/wiki/Thomas_Callister_Hales">Thomas Hales</a>, <span class="venue">in revision</span>. (<a href="https://arxiv.org/abs/2609.00997">arXiv</a>)
         <div class="abstract">
           <p>The truncated octahedron of Archimedes uniquely minimizes surface area at fixed volume among convex bodies that tile 3D space by translations.</p>
@@ -218,7 +270,7 @@
     <h2 id="notes">Expository / Notes</h2>
     <!-- Copy a whole <li> ... </li> block to add an entry. -->
     <ul>
-      <li>An elementary proof of sphere packing theorems in dimensions 8 and 24 (<a href="new-Viazovska-8-24.pdf">notes</a>)</li>
+      <li>An elementary proof of the sphere packing theorems in 8 and 24 dimensions (<a href="new-Viazovska-8-24.pdf">notes</a>)</li>
       <li>Founding Editor of the <a class="inline-link" href="https://pimr.pitt.edu">Pittsburgh Interdisciplinary Mathematics Review</a> (with <a class="inline-link" href="https://ncmaclachlan.github.io">Neil MacLachlan</a>)</li>
     </ul>
   </main>
