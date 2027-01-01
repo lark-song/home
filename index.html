@@ -127,7 +127,10 @@
       main { padding-bottom: 64px; }
       header { flex-direction: column; }
       header:has(> picture.portrait) { margin-top: max(8px, calc(-4px - var(--portrait-y, 0px))); }
-      h1 { font-size: clamp(23px, 6.5vw, 30px); }
+      header h1 {
+        position: absolute; width: 1px; height: 1px; margin: -1px;
+        overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+      }
       .portrait { width: 104px; }
       h2 { scroll-margin-top: 88px; }
       nav.extended { max-height: min(35vh, 110px); }
